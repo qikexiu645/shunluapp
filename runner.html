@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#080C0B">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="顺路代拿员">
+<meta name="description" content="顺路 · 代拿员专属接单端。账号由校园管理员开通。">
+<title>顺路 · 代拿员</title>
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="manifest" href="manifest-runner.webmanifest">
+<link rel="stylesheet" href="assets/css/runner.css">
+</head>
+<body>
+  <div class="r-stage">
+    <div class="r-aura" aria-hidden="true"></div>
+    <div class="r-main">
+      <div class="r-phone">
+        <div class="r-screen">
+          <div class="r-statusbar" aria-hidden="true">
+            <span class="r-clock" id="rClock">9:41</span>
+            <span class="r-island"></span>
+            <span class="r-signal">
+              <svg viewBox="0 0 18 12" width="17" height="11" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="4.5" y="6" width="3" height="6" rx="1"/><rect x="9" y="3.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="1" width="3" height="11" rx="1"/></svg>
+              <svg viewBox="0 0 26 12" width="25" height="11" fill="none"><rect x="0.6" y="0.6" width="21.5" height="10.8" rx="3.2" stroke="currentColor" stroke-opacity=".4"/><rect x="2.4" y="2.4" width="15.5" height="7.2" rx="1.8" fill="currentColor"/><path d="M24 4.2v3.6a2 2 0 0 0 0-3.6Z" fill="currentColor" fill-opacity=".45"/></svg>
+            </span>
+          </div>
+          <main class="r-body" id="rView"></main>
+          <nav class="r-tabbar" id="rTabs" aria-label="代拿员导航"></nav>
+          <div class="toast-root" id="toastRoot" role="status" aria-live="polite"></div>
+          <div class="flash-root" id="flashRoot" aria-hidden="true"></div>
+        </div>
+      </div>
+      <p class="r-caption"><span></span>顺路 · 代拿员专属端<span class="r-sep"></span>账号由管理员开通</p>
+    </div>
+  </div>
+
+  <script src="assets/js/network.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/accounts.js"></script>
+  <script src="assets/js/support-store.js"></script>
+  <script src="assets/js/runner-applications.js"></script>
+  <script src="assets/js/runner-store.js"></script>
+  <script src="assets/js/runner.js"></script>
+</body>
+</html>

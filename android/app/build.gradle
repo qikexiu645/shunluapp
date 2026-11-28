@@ -1,0 +1,44 @@
+plugins {
+    id 'com.android.application'
+}
+
+def serverUrl = project.findProperty('SHUNLU_SERVER_URL') ?: 'http://10.0.2.2:3000'
+
+android {
+    namespace 'com.shunlu.app'
+    compileSdk 34
+
+    defaultConfig {
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '3.0.0'
+    }
+
+    flavorDimensions 'endpoint'
+    productFlavors {
+        student {
+            dimension 'endpoint'
+            applicationId 'com.shunlu.student'
+            resValue 'string', 'app_name', '顺路学生端'
+            buildConfigField 'String', 'START_PAGE', '"index.html"'
+            buildConfigField 'String', 'SERVER_URL', "\"${serverUrl}\""
+        }
+        runner {
+            dimension 'endpoint'
+            applicationId 'com.shunlu.runner'
+            resValue 'string', 'app_name', '顺路代拿员'
+            buildConfigField 'String', 'START_PAGE', '"runner.html"'
+            buildConfigField 'String', 'SERVER_URL', "\"${serverUrl}\""
+        }
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

@@ -1,0 +1,8 @@
+.git
+.gitignore
+android/.gradle
+android/.idea
+android/.manual-build
+android/dist/*.idsig
+server/data/*.json
+*.log

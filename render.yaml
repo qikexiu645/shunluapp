@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: shunlu
+    runtime: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: ADMIN_INVITE
+        sync: false
+    disk:
+      name: shunlu-data
+      mountPath: /app/server/data
+      sizeGB: 1

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#F7F5F1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="顺路学生端">
+<meta name="description" content="顺路 · 学生端 —— 校园外卖代拿。南北区食堂、奶茶、水果，一键代取，送到宿舍楼下。">
+<title>顺路 · 学生端</title>
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="stage">
+    <div class="stage__aura" aria-hidden="true"></div>
+    <div class="stage__aura stage__aura--2" aria-hidden="true"></div>
+
+    <div class="stage__main">
+      <div class="phone" id="phone">
+        <div class="phone__frame">
+          <div class="statusbar" aria-hidden="true">
+            <span class="statusbar__time" id="clock">9:41</span>
+            <span class="statusbar__island"></span>
+            <span class="statusbar__icons">
+              <svg viewBox="0 0 18 12" width="17" height="11" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="4.5" y="6" width="3" height="6" rx="1"/><rect x="9" y="3.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="1" width="3" height="11" rx="1"/></svg>
+              <svg viewBox="0 0 16 12" width="15" height="11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.4 4.2a9.6 9.6 0 0 1 13.2 0"/><path d="M4 7a6 6 0 0 1 8 0"/><path d="M6.6 9.6a2.4 2.4 0 0 1 2.8 0"/></svg>
+              <svg viewBox="0 0 26 12" width="25" height="11" fill="none"><rect x="0.6" y="0.6" width="21.5" height="10.8" rx="3.2" stroke="currentColor" stroke-opacity=".4"/><rect x="2.4" y="2.4" width="15.5" height="7.2" rx="1.8" fill="currentColor"/><path d="M24 4.2v3.6a2 2 0 0 0 0-3.6Z" fill="currentColor" fill-opacity=".45"/></svg>
+            </span>
+          </div>
+
+          <div class="app-body" id="appBody">
+            <div class="view" id="view"></div>
+          </div>
+
+          <div class="dock" id="dock"></div>
+          <nav class="tabbar" id="tabbar" aria-label="主导航"></nav>
+
+          <div class="sheet-root" id="sheetRoot" aria-hidden="true"></div>
+          <div class="toast-root" id="toastRoot" role="status" aria-live="polite"></div>
+          <div class="flash-root" id="flashRoot" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <p class="stage__caption">
+        <span class="stage__dot"></span>
+        顺路 · 让顺路变成顺风
+        <span class="stage__sep"></span>
+        <span class="stage__hint">桌面端为手机预览</span>
+      </p>
+    </div>
+  </div>
+
+  <script src="assets/js/network.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/support-store.js"></script>
+  <script src="assets/js/runner-applications.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

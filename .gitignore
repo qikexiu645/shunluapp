@@ -1,0 +1,13 @@
+node_modules
+server/data/*.json
+server/data/*.tmp
+server/data/*.log
+android/.gradle
+android/.idea
+android/local.properties
+android/.manual-build
+android/dist/*.idsig
+*.log
+.DS_Store
+
+.*block*.js
